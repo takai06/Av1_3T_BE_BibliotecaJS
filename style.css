@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(90deg, #1e3a8a, #6d28d9);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #4b0082;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+#menu {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #4b0082;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #6a0dad;
+}
+
+#formulario {
+  margin: 20px auto;
+  max-width: 400px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#formulario input {
+  display: block;
+  width: 95%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+.oculto {
+  display: none;
+}
+
+#saida {
+  margin: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}

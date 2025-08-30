@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Biblioteca</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Sistema de Biblioteca</h1>
+  </header>
+
+  <main>
+    <section id="menu">
+      <button onclick="mostrarFormulario()">Cadastrar Livro</button>
+      <button onclick="listarLivros()">Listar Livros</button>
+      <button onclick="gerarRelatorio()">Gerar Relatório</button>
+      <button onclick="calcularTotal()">Calcular Total</button>
+    </section>
+
+    <section id="formulario" class="oculto">
+      <h2>Cadastrar Novo Livro</h2>
+      <form onsubmit="cadastrarLivro(event)">
+        <input type="text" id="titulo" placeholder="Título" required>
+        <input type="text" id="autor" placeholder="Autor" required>
+        <input type="number" id="ano" placeholder="Ano de publicação" required>
+        <input type="number" id="quantidade" placeholder="Quantidade" required>
+        <button type="submit">Salvar</button>
+        <button type="button" onclick="fecharFormulario()">Cancelar</button>
+      </form>
+    </section>
+
+    <section id="saida">
+      <!-- Aqui aparecem relatórios, listagens e mensagens -->
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
